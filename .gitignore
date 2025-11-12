@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/
+data/
+*.csv
+*.log
+# keep your trained model if you want instant evaluation
+!trading_agent_ppo.zip
